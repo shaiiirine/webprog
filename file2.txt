@@ -1,2 +1,4 @@
 "This is file two." 
 "this is the new line for file two." 
+[master ad1690b] Add another line for demo
+ 1 file changed, 1 insertion(+)
